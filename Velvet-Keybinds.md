@@ -1,5 +1,5 @@
 
-# :cake: Velvet Keybinds
+# 🍰 Velvet Keybinds
 
 > [!IMPORTANT]
 > For **changed keybinds**, It is formatted as: Current Keybind / Default Keybind (Old Keybind).
@@ -8,7 +8,7 @@
 >
 > Some keybinds require a 100% / Full sized keyboard. Please adjust personally if needed!
 
-# :earth_americas: Vanilla Minecraft Keybinds
+# 🌎 Vanilla Minecraft Keybinds
 
 (~92% un-touched but see changes)
 
@@ -83,7 +83,7 @@
 | Toggle Fullsceen               | F11         | :heavy_check_mark: |
 | Toggle Perspective             | F5          | :heavy_check_mark: |
 
-# :cake: Velvet Modpack Mod Keybinds
+# 🍰 Velvet Modpack Mod Keybinds
 
 ## Ad Astra
 
